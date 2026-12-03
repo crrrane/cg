@@ -180,7 +180,7 @@ Mesh buildPyramid() {
 
 constexpr uint32_t object_count = 3;
 constexpr VkDeviceSize object_stride = 256;
-constexpr const char* texture_path = TEXTURES_DIR "/pyramid.png";
+constexpr const char* texture_path = TEXTURES_DIR "/pyramid.jpg";
 
 struct SceneUniforms {
 	Mat4 view_projection;
